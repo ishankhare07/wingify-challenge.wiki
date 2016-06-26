@@ -4,7 +4,7 @@ GET /item/<item_id>
 ```
 
 ###### Example
-```
+```python
 response = requests.get('http://wingify-challenge.herokuapp.com/item/2', headers=headers)
 
 response.json()
