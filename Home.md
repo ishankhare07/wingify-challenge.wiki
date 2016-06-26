@@ -1,0 +1,12 @@
+Welcome to the wingify-challenge wiki!
+
+Api Docs
+
+1. Signup
+  * Checking available usernames
+2. Login
+3. Using the Api Token
+4. Create a new item
+5. Get Items created by a user
+6. Get Item through `item_id`
+7. Search items
