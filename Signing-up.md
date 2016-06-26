@@ -22,7 +22,7 @@ POST /signup
 ```python
 import requests
 response = requests.post('http://wingify-challenge.herokuapp.com/signup', json=dict(firstname='ishan',
-                lastname='khare', username='ishankhare07', password='*****'))
+                lastname='khare', username='ishankhare07', password='password'))
 response.json()
 {
   'api_token': 'eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwiZXhwaXJlcyI6MTQ2Njk4MTIxMi4yODA0MjMsInVzZXJuYW1lIjoiaXNoYW5raGFyZTA3In0.cRlM0w2u6DSj6wUVLJi6Hyv2-x6ezRPVdpbFgWnX1os',
