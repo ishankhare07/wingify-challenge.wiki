@@ -5,10 +5,10 @@ POST /signup
 ##### JSON
 | Name | Type | Description |
 |------|-------|------------|
-| firstname | string | firstname of the user |
-| lastname | string | lastname of the user |
-| username | string | desired username|
-| password | string | desired password|
+| firstname | string | **Required.** Firstname of the user |
+| lastname | string | **Required.** Lastname of the user |
+| username | string | **Required.** Desired username|
+| password | string | **Required.** Desired password|
 
 ##### Response
 ```json
