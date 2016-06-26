@@ -9,5 +9,5 @@ Api Docs
 3. [Using the Api Token](https://github.com/ishankhare07/wingify-challenge/wiki/Using-Api-Token)
 4. [Create a new item](https://github.com/ishankhare07/wingify-challenge/wiki/Create-new-Item)
 5. [Get Items created by a user](https://github.com/ishankhare07/wingify-challenge/wiki/Get-user-items)
-6. Get Item through `item_id`
+6. [Get Item through `item_id`](https://github.com/ishankhare07/wingify-challenge/wiki/Get-item-through-item-id)
 7. Search items
