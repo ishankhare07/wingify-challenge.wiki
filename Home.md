@@ -3,7 +3,8 @@ Welcome to the wingify-challenge wiki!
 Api Docs
 
 1. Signup
-  * Checking available usernames
+  * [Checking available usernames](https://github.com/ishankhare07/wingify-challenge/wiki/Check-available-usernames)
+  * Signing up
 2. Login
 3. Using the Api Token
 4. Create a new item
