@@ -6,8 +6,8 @@ JSON
 
 | Name | Type | Description |
 |-------|-------|-----------|
-| username | string | username for the account |
-| password | string | password for the account |
+| username | string | **Required.** Username for the account |
+| password | string | **Required.** Password for the account |
 
 ###### Example
 ```python
